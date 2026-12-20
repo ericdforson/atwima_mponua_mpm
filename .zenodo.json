@@ -1,0 +1,21 @@
+{
+  "title": "Code for: Evaluating prospectivity learners that need no negative labels, with cluster-zone, anomaly-premise and host-domain transfer tests for Birimian gold in Ghana",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-20",
+  "description": "<p>Python code that reproduces the results, tables and figures of the manuscript <em>Evaluating prospectivity learners that need no negative labels, with cluster-zone, anomaly-premise and host-domain transfer tests for Birimian gold in Ghana</em> (Atwima Mponua District, Ghana).</p><p>The workflow (atwima_mpm.py, with settings and helpers in aux_func.py and figures in figures.py) compares seven learners trained without negative labels (one-class SVM, Gaussian-mixture density, Bagging-PU, Elkan and Noto PU classifier, MaxEnt, isolation forest and autoencoder) with decision tree and random forest benchmarks under nested spatial block cross-validation, with block-bootstrap intervals and multiple-comparison corrections. It adds a cluster-zone AUC, a model-free test of the anomaly premise and a transfer gap between two gold-bearing host domains, builds area-percentile prospectivity, consensus, agreement and MESS maps, and ranks exploration targets. check_against_paper() compares the outputs with the published values.</p><p>The input data (airborne magnetic and radiometric grids, gold occurrences) are proprietary and not included. make_synthetic_data.py writes a synthetic dataset with the same files and fields so that the full workflow can be run. See README.md.</p>",
+  "creators": [
+    {"name": "Forson, Eric Dominic", "affiliation": "Department of Physics, University of Ghana, Legon, Accra, Ghana"},
+    {"name": "Nunoo, Samuel", "affiliation": "Department of Earth Science, University of Ghana, Legon, Accra, Ghana"},
+    {"name": "Amponsah, Prince Ofori", "affiliation": "Department of Earth Science, University of Ghana, Legon, Accra, Ghana"},
+    {"name": "Agyapong, Theophilus Owusu", "affiliation": "Department of Earth Science, University of Ghana, Legon, Accra, Ghana"},
+    {"name": "Yankson, Alfred Ato", "affiliation": "Department of Physics, University of Ghana, Legon, Accra, Ghana"},
+    {"name": "Agyeman, Benjamin Owusu", "affiliation": "Department of Physics, University of Ghana, Legon, Accra, Ghana"},
+    {"name": "Owusu Sekyere, Agyeiwaa Franklina", "affiliation": "Department of Physics, University of Ghana, Legon, Accra, Ghana"},
+    {"name": "Ayikwei, Abigail Enyonam", "affiliation": "Department of Earth Science, University of Ghana, Legon, Accra, Ghana"}
+  ],
+  "keywords": ["mineral prospectivity mapping", "one-class classification", "positive-unlabelled learning", "MaxEnt", "model transferability", "spatial cross-validation", "Birimian gold", "airborne geophysics", "Ghana"],
+  "license": "MIT",
+  "access_right": "open",
+  "language": "eng"
+}
