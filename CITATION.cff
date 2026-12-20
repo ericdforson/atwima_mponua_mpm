@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Evaluating prospectivity learners that need no negative labels, with cluster-zone, anomaly-premise and host-domain transfer tests for Birimian gold in Ghana"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+type: software
+authors:
+  - family-names: "Forson"
+    given-names: "Eric Dominic"
+    affiliation: "Department of Physics, University of Ghana, Legon, Accra, Ghana"
+  - family-names: "Nunoo"
+    given-names: "Samuel"
+    affiliation: "Department of Earth Science, University of Ghana, Legon, Accra, Ghana"
+  - family-names: "Amponsah"
+    given-names: "Prince Ofori"
+    affiliation: "Department of Earth Science, University of Ghana, Legon, Accra, Ghana"
+  - family-names: "Agyapong"
+    given-names: "Theophilus Owusu"
+    affiliation: "Department of Earth Science, University of Ghana, Legon, Accra, Ghana"
+  - family-names: "Yankson"
+    given-names: "Alfred Ato"
+    affiliation: "Department of Physics, University of Ghana, Legon, Accra, Ghana"
+  - family-names: "Agyeman"
+    given-names: "Benjamin Owusu"
+    affiliation: "Department of Physics, University of Ghana, Legon, Accra, Ghana"
+  - family-names: "Owusu Sekyere"
+    given-names: "Agyeiwaa Franklina"
+    affiliation: "Department of Physics, University of Ghana, Legon, Accra, Ghana"
+  - family-names: "Ayikwei"
+    given-names: "Abigail Enyonam"
+    affiliation: "Department of Earth Science, University of Ghana, Legon, Accra, Ghana"
+keywords:
+  - "mineral prospectivity mapping"
+  - "one-class classification"
+  - "positive-unlabelled learning"
+  - "MaxEnt"
+  - "model transferability"
+  - "spatial cross-validation"
+  - "Birimian gold"
+  - "airborne geophysics"
+  - "Ghana"
