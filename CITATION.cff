@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this code, please cite it as below."
 title: "Code for: Evaluating prospectivity learners that need no negative labels, with cluster-zone, anomaly-premise and host-domain transfer tests for Birimian gold in Ghana"
 version: 1.0.0
+doi: 10.5281/zenodo.25450390
+repository-code: "https://github.com/ericdforson/atwima_mponua_mpm"
 date-released: 2026-12-20
 license: MIT
 type: software
